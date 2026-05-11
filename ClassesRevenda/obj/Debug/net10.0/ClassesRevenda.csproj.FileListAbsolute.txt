@@ -1,0 +1,11 @@
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/bin/Debug/net10.0/ClassesRevenda.deps.json
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/bin/Debug/net10.0/ClassesRevenda.dll
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/bin/Debug/net10.0/ClassesRevenda.pdb
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ClassesRevenda.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ClassesRevenda.AssemblyInfoInputs.cache
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ClassesRevenda.AssemblyInfo.cs
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ClassesRevenda.csproj.CoreCompileInputs.cache
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ClassesRevenda.dll
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/refint/ClassesRevenda.dll
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ClassesRevenda.pdb
+/Users/alanmedeiros/Lab03Revenda/ClassesRevenda/obj/Debug/net10.0/ref/ClassesRevenda.dll

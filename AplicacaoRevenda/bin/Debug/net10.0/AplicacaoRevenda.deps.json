@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AplicacaoRevenda/1.0.0": {
+        "dependencies": {
+          "ClassesRevenda": "1.0.0"
+        },
+        "runtime": {
+          "AplicacaoRevenda.dll": {}
+        }
+      },
+      "ClassesRevenda/1.0.0": {
+        "runtime": {
+          "ClassesRevenda.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AplicacaoRevenda/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClassesRevenda/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
